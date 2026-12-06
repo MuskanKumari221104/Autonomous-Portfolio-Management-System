@@ -1,0 +1,23 @@
+# Application
+APP_NAME="Autonomous Portfolio Management System"
+ENVIRONMENT=development
+LOG_LEVEL=INFO
+
+# Security (override in production via environment variables)
+JWT_SECRET_KEY=change-me-in-production-use-strong-256-bit-secret
+JWT_ALGORITHM=HS256
+ACCESS_TOKEN_EXPIRE_MINUTES=1440
+
+# Database (PostgreSQL in production; automatic SQLite fallback if unset or unreachable)
+DATABASE_URL=sqlite:///./apms.db
+# DATABASE_URL=postgresql+psycopg2://user:password@localhost:5432/apms_db
+
+# CORS (comma-separated origins)
+CORS_ORIGINS=http://localhost:5173,http://127.0.0.1:5173
+
+# Financial Data
+ENABLE_YFINANCE=true
+RISK_FREE_RATE=0.0425
+
+# Frontend (Vite)
+VITE_API_BASE_URL=http://localhost:8000/api

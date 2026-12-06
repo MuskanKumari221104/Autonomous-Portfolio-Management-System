@@ -1,0 +1,20 @@
+{
+  "universe_name": "AegisQuant Institutional Multi-Asset Universe",
+  "assets": [
+    {"symbol": "AAPL", "name": "Apple Inc.", "asset_class": "Equity", "sector": "Technology"},
+    {"symbol": "MSFT", "name": "Microsoft Corporation", "asset_class": "Equity", "sector": "Technology"},
+    {"symbol": "NVDA", "name": "NVIDIA Corporation", "asset_class": "Equity", "sector": "Semiconductors"},
+    {"symbol": "GOOGL", "name": "Alphabet Inc.", "asset_class": "Equity", "sector": "Communication Services"},
+    {"symbol": "AMZN", "name": "Amazon.com Inc.", "asset_class": "Equity", "sector": "Consumer Discretionary"},
+    {"symbol": "JPM", "name": "JPMorgan Chase & Co.", "asset_class": "Equity", "sector": "Financials"},
+    {"symbol": "JNJ", "name": "Johnson & Johnson", "asset_class": "Equity", "sector": "Healthcare"},
+    {"symbol": "SPY", "name": "SPDR S&P 500 ETF Trust", "asset_class": "Equity", "sector": "Broad Market"},
+    {"symbol": "QQQ", "name": "Invesco QQQ Trust", "asset_class": "Equity", "sector": "Growth / Nasdaq-100"},
+    {"symbol": "BND", "name": "Vanguard Total Bond Market ETF", "asset_class": "Fixed Income", "sector": "Investment Grade Bonds"},
+    {"symbol": "TLT", "name": "iShares 20+ Year Treasury Bond ETF", "asset_class": "Fixed Income", "sector": "Long Duration Treasuries"},
+    {"symbol": "LQD", "name": "iShares iBoxx Investment Grade Corporate Bond ETF", "asset_class": "Fixed Income", "sector": "Corporate Bonds"},
+    {"symbol": "GLD", "name": "SPDR Gold Shares", "asset_class": "Commodity", "sector": "Precious Metals"},
+    {"symbol": "VNQ", "name": "Vanguard Real Estate ETF", "asset_class": "Real Estate", "sector": "REITs"},
+    {"symbol": "SHY", "name": "iShares 1-3 Year Treasury Bond ETF", "asset_class": "Cash Equivalent", "sector": "Short-Term Treasuries"}
+  ]
+}
